@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThermoScale — Temperature Converter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="converter-card" aria-labelledby="app-title">
+      <header class="card-header">
+        <div class="header-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z" />
+          </svg>
+          <span>Precision Thermal Utility</span>
+        </div>
+        <h1 id="app-title">Temperature Converter</h1>
+        <p class="subtitle">
+          Convert accurately between Celsius, Fahrenheit, and Kelvin with live input validation.
+        </p>
+      </header>
+
+      <form id="converter-form" class="converter-form" novalidate>
+        <!-- Temperature Input -->
+        <div class="field-group">
+          <label for="temp-input" class="field-label">Temperature Value</label>
+          <div class="input-wrapper">
+            <input
+              type="text"
+              id="temp-input"
+              name="temperature"
+              inputmode="decimal"
+              autocomplete="off"
+              placeholder="Enter temperature (e.g. 25, -40, 273.15)"
+              aria-describedby="input-feedback"
+            />
+            <span class="input-unit-badge" id="input-unit-badge">°C</span>
+          </div>
+          <p id="input-feedback" class="feedback-message" role="alert" aria-live="polite"></p>
+        </div>
+
+        <!-- Input Unit Radio Buttons -->
+        <fieldset class="field-group unit-fieldset">
+          <legend class="field-label">Input Unit</legend>
+          <div class="radio-group" role="radiogroup" aria-label="Choose input unit">
+            <label class="radio-pill">
+              <input type="radio" name="inputUnit" value="C" checked />
+              <span>Celsius (°C)</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="inputUnit" value="F" />
+              <span>Fahrenheit (°F)</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="inputUnit" value="K" />
+              <span>Kelvin (K)</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Output Unit Selector -->
+        <div class="field-group">
+          <label for="output-unit" class="field-label">Output Display Mode</label>
+          <select id="output-unit" name="outputUnit" class="select-control">
+            <option value="ALL">All Units Simultaneously (°C, °F, K)</option>
+            <option value="C">Celsius (°C)</option>
+            <option value="F">Fahrenheit (°F)</option>
+            <option value="K">Kelvin (K)</option>
+          </select>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="actions-row">
+          <button type="submit" id="convert-btn" class="btn-convert">Convert Temperature</button>
+          <button type="button" id="reset-btn" class="btn-reset">Reset</button>
+        </div>
+      </form>
+
+      <!-- Result Display Area -->
+      <section class="results-section" aria-label="Converted temperature results" aria-live="polite">
+        <div class="results-header">
+          <h2>Converted Values</h2>
+          <span class="thermal-badge" id="thermal-badge">Enter a value</span>
+        </div>
+
+        <div class="results-grid" id="results-grid">
+          <article class="result-tile" data-unit="C">
+            <span class="result-scale">Celsius</span>
+            <strong class="result-value" id="res-c">— °C</strong>
+          </article>
+
+          <article class="result-tile" data-unit="F">
+            <span class="result-scale">Fahrenheit</span>
+            <strong class="result-value" id="res-f">— °F</strong>
+          </article>
+
+          <article class="result-tile" data-unit="K">
+            <span class="result-scale">Kelvin</span>
+            <strong class="result-value" id="res-k">— K</strong>
+          </article>
+        </div>
+      </section>
+
+      <footer class="card-footer">
+        <span>Absolute Zero Limits: −273.15 °C &middot; −459.67 °F &middot; 0 K</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solis Audio — Studio-Grade Wireless Headphones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed / Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Solis Audio Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+            <path d="M8 14V10M12 16V8M16 14V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-name">SOLIS AUDIO</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#about" class="nav-link">Craftsmanship</a>
+        <a href="#models" class="nav-link">Lineup</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-cta">Pre-Order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">GEN 3 ACOUSTIC SERIES</span>
+          <h1 class="hero-title">Pure studio clarity, untethered.</h1>
+          <p class="hero-subtitle">
+            Engineered with custom 45mm beryllium drivers, adaptive hybrid noise cancellation, and
+            48 hours of lossless wireless playback for creators and listeners who refuse compromise.
+          </p>
+          <div class="hero-actions">
+            <a href="#models" class="btn btn-primary">Explore Lineup</a>
+            <a href="#features" class="btn btn-secondary">Discover Features</a>
+          </div>
+          <div class="hero-metrics" aria-label="Key product highlights">
+            <div class="metric-item">
+              <strong class="metric-value">48 hrs</strong>
+              <span class="metric-label">ANC Battery Life</span>
+            </div>
+            <div class="metric-item">
+              <strong class="metric-value">-46 dB</strong>
+              <span class="metric-label">Adaptive Isolation</span>
+            </div>
+            <div class="metric-item">
+              <strong class="metric-value">245 g</strong>
+              <span class="metric-label">Featherweight Alloy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="product-showcase">
+            <div class="showcase-badge">Studio Reference · 2026 Edition</div>
+            <svg class="headphone-svg" viewBox="0 0 360 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28" />
+                  <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="bandGrad" x1="60" y1="30" x2="300" y2="220" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#e2e8f0" />
+                  <stop offset="50%" stop-color="#94a3b8" />
+                  <stop offset="100%" stop-color="#475569" />
+                </linearGradient>
+              </defs>
+              <circle cx="180" cy="165" r="135" fill="url(#glow)" />
+              <circle cx="180" cy="165" r="110" stroke="#334155" stroke-dasharray="5 7" stroke-width="1.5" />
+              <!-- Headband -->
+              <path
+                d="M78 175V145C78 86 123 42 180 42C237 42 282 86 282 145V175"
+                stroke="url(#bandGrad)"
+                stroke-width="18"
+                stroke-linecap="round"
+              />
+              <path
+                d="M110 72C131 54 155 46 180 46C205 46 229 54 250 72"
+                stroke="#f59e0b"
+                stroke-width="4"
+                stroke-linecap="round"
+              />
+              <!-- Left Ear Cup -->
+              <rect x="54" y="156" width="44" height="96" rx="22" fill="#1e293b" stroke="#64748b" stroke-width="3" />
+              <rect x="86" y="166" width="16" height="76" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="2" />
+              <circle cx="72" cy="204" r="10" fill="#0f172a" stroke="#f59e0b" stroke-width="2" />
+              <!-- Right Ear Cup -->
+              <rect x="262" y="156" width="44" height="96" rx="22" fill="#1e293b" stroke="#64748b" stroke-width="3" />
+              <rect x="258" y="166" width="16" height="76" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="2" />
+              <circle cx="288" cy="204" r="10" fill="#0f172a" stroke="#f59e0b" stroke-width="2" />
+              <!-- Soundwave Arcs -->
+              <path d="M132 195C142 183 142 225 132 213" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M148 183C164 166 164 242 148 225" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M228 195C218 183 218 225 228 213" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M212 183C196 166 196 242 212 225" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" />
+              <circle cx="180" cy="204" r="6" fill="#f59e0b" />
+            </svg>
+            <div class="showcase-footer">
+              <span>Lossless USB-C &amp; Bluetooth 5.4</span>
+              <span class="price-tag">From $299</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Section 1: Features -->
+    <section id="features" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CORE ENGINEERING</span>
+          <h2 class="section-title">Designed to disappear around the music</h2>
+          <p class="section-desc">
+            Every acoustic chamber, microphone array, and cushion contour is calibrated for long
+            listening sessions without ear fatigue.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2a7 7 0 0 0-7 7v6a3 3 0 0 0 3 3h1v-7H6V9a6 6 0 1 1 12 0v2h-3v7h1a3 3 0 0 0 3-3V9a7 7 0 0 0-7-7z" />
+              </svg>
+            </div>
+            <h3>45mm Beryllium Drivers</h3>
+            <p>
+              Ultra-stiff, low-mass diaphragms deliver tight sub-bass response and crystalline
+              vocals with near-zero harmonic distortion across 10 Hz – 40 kHz.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M11 5L6 9H2v6h4l5 4V5z" />
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+              </svg>
+            </div>
+            <h3>Adaptive Hybrid ANC</h3>
+            <p>
+              Eight precision MEMS microphones sample ambient cabin and street noise 48,000 times
+              per second, silencing distractions without altering tonal balance.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="7" width="16" height="10" rx="2" />
+                <path d="M22 11v2" />
+                <path d="M6 12h6" />
+              </svg>
+            </div>
+            <h3>48-Hour Rapid Charge</h3>
+            <p>
+              Fly cross-continent on a single charge. Ten minutes on USB-C fast charging restores
+              up to 8 full hours of continuous active noise cancellation.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Section 2: About / Craftsmanship -->
+    <section id="about" class="section section-dark">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <span class="section-tag">CRAFTSMANSHIP</span>
+          <h2 class="section-title">Built from recycled aluminum, tuned by mastering engineers.</h2>
+          <p>
+            Solis Audio started in a small acoustic lab with a simple conviction: wireless
+            convenience shouldn't sound compressed. We replaced brittle plastics with bead-blasted
+            aerospace aluminum yokes and replaceable lambskin-grade memory foam cushions.
+          </p>
+          <p>
+            Each headset is individually frequency-tested before leaving the bench, ensuring both
+            left and right channels match within ±0.5 dB for an accurate, wide soundstage.
+          </p>
+          <ul class="check-list">
+            <li>Modular battery and ear cushions designed for 5+ years of service</li>
+            <li>Multipoint Bluetooth 5.4 + 24-bit/96 kHz wired USB-C DAC mode</li>
+            <li>Fold-flat anodized travel case with magnetic cable organizer</li>
+          </ul>
+        </div>
+
+        <div class="about-panel">
+          <div class="spec-card">
+            <h3>Acoustic Laboratory Profile</h3>
+            <div class="spec-row">
+              <span>Frequency Response</span>
+              <strong>10 Hz – 40,000 Hz</strong>
+            </div>
+            <div class="spec-row">
+              <span>Supported Codecs</span>
+              <strong>LDAC, aptX Lossless, AAC</strong>
+            </div>
+            <div class="spec-row">
+              <span>Channel Matching</span>
+              <strong>±0.5 dB Calibrated</strong>
+            </div>
+            <div class="spec-row">
+              <span>Microphone Array</span>
+              <strong>8x Beamforming MEMS</strong>
+            </div>
+            <div class="spec-row">
+              <span>Clamping Force</span>
+              <strong>3.8 N Ergonomic Fit</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Section 3: Lineup -->
+    <section id="models" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CHOOSE YOUR EDITION</span>
+          <h2 class="section-title">Two models, one acoustic standard</h2>
+          <p class="section-desc">
+            Select the everyday commuter edition or step up to the calibrated studio flagship.
+          </p>
+        </div>
+
+        <div class="models-grid">
+          <article class="model-card">
+            <div class="model-top">
+              <h3>Solis Air</h3>
+              <p class="model-tagline">Everyday wireless clarity for travel and focus.</p>
+              <div class="model-price">$299</div>
+            </div>
+            <ul class="model-specs">
+              <li>40mm Dynamic Composite Drivers</li>
+              <li>42 Hours ANC Playback</li>
+              <li>Hybrid Active Noise Cancellation</li>
+              <li>USB-C Fast Charge &amp; Multipoint</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline full-width">Reserve Solis Air</a>
+          </article>
+
+          <article class="model-card model-featured">
+            <div class="popular-pill">Most Popular</div>
+            <div class="model-top">
+              <h3>Solis Studio Pro</h3>
+              <p class="model-tagline">Reference-grade beryllium drivers &amp; lossless DAC.</p>
+              <div class="model-price">$429</div>
+            </div>
+            <ul class="model-specs">
+              <li>45mm Custom Beryllium Drivers</li>
+              <li>48 Hours ANC + Spatial Head Tracking</li>
+              <li>24-bit/96 kHz Wired USB-C Studio Mode</li>
+              <li>Hard-Shell Travel Case &amp; Braided Cables</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary full-width">Reserve Studio Pro</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Section 4: Testimonials -->
+    <section id="testimonials" class="section section-tint">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">COMMUNITY &amp; CRITICS</span>
+          <h2 class="section-title">Trusted by sound designers and daily commuters</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <p class="quote-text">
+              "The midrange detail on the Studio Pro rivals my wired open-back studio monitors, yet
+              it completely erases airplane cabin rumble."
+            </p>
+            <footer class="quote-author">
+              <strong>Aarav Mehta</strong>
+              <span>Film Score Composer</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="quote-text">
+              "I wear headphones for six hours a day editing podcasts. Zero top-of-head pressure and
+              the battery lasted an entire two-week work trip."
+            </p>
+            <footer class="quote-author">
+              <strong>Elena Vance</strong>
+              <span>Audio Producer</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="quote-text">
+              "Switching instantaneously between my laptop and phone without touching Bluetooth
+              menus is effortless. Easily my favorite piece of desk gear."
+            </p>
+            <footer class="quote-author">
+              <strong>Marcus Chen</strong>
+              <span>Software Architect</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call-to-Action Banner -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <h2>Ready to hear what was missing in your mix?</h2>
+          <p>Pre-orders ship worldwide with a 30-day studio trial and 2-year hardware warranty.</p>
+        </div>
+        <a href="#contact" class="btn btn-primary">Claim Early Access</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-name">SOLIS AUDIO</span>
+        </a>
+        <p>
+          Precision wireless acoustics crafted for focused creators, engineers, and everyday
+          listeners.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">Craftsmanship</a></li>
+          <li><a href="#models">Lineup</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@solisaudio.example">hello@solisaudio.example</a></li>
+          <li><span>+1 (555) 234-8910</span></li>
+          <li><span>420 Acoustic Way, Austin, TX</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#contact" aria-label="Instagram">Instagram</a>
+          <a href="#contact" aria-label="X Twitter">X / Twitter</a>
+          <a href="#contact" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#contact" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Solis Audio Inc. All rights reserved. Built as Oasis Infobyte WebDev Level 1 Task 1.</p>
+    </div>
+  </footer>
+</body>
+</html>
